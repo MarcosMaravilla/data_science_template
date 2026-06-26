@@ -56,3 +56,6 @@ desktop.ini
 /_site/
 /.quarto/
 *_files/
+
+# -- Codex internal ----------------------
+.agents/
